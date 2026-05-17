@@ -1,0 +1,15 @@
+/Users/apple/Projects/CodeTest/bin/Debug/net8.0/CodeTest
+/Users/apple/Projects/CodeTest/bin/Debug/net8.0/CodeTest.deps.json
+/Users/apple/Projects/CodeTest/bin/Debug/net8.0/CodeTest.runtimeconfig.json
+/Users/apple/Projects/CodeTest/bin/Debug/net8.0/CodeTest.dll
+/Users/apple/Projects/CodeTest/bin/Debug/net8.0/CodeTest.pdb
+/Users/apple/Projects/CodeTest/obj/Debug/net8.0/CodeTest.GeneratedMSBuildEditorConfig.editorconfig
+/Users/apple/Projects/CodeTest/obj/Debug/net8.0/CodeTest.AssemblyInfoInputs.cache
+/Users/apple/Projects/CodeTest/obj/Debug/net8.0/CodeTest.AssemblyInfo.cs
+/Users/apple/Projects/CodeTest/obj/Debug/net8.0/CodeTest.csproj.CoreCompileInputs.cache
+/Users/apple/Projects/CodeTest/obj/Debug/net8.0/CodeTest.sourcelink.json
+/Users/apple/Projects/CodeTest/obj/Debug/net8.0/CodeTest.dll
+/Users/apple/Projects/CodeTest/obj/Debug/net8.0/refint/CodeTest.dll
+/Users/apple/Projects/CodeTest/obj/Debug/net8.0/CodeTest.pdb
+/Users/apple/Projects/CodeTest/obj/Debug/net8.0/CodeTest.genruntimeconfig.cache
+/Users/apple/Projects/CodeTest/obj/Debug/net8.0/ref/CodeTest.dll
